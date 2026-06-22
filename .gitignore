@@ -14,3 +14,10 @@ venv/
 scratch/
 *.secret
 .env
+
+# macOS metadata
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
